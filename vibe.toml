@@ -2,25 +2,9 @@
 name = "pi"
 group = "org.vibevm.pi"
 kind = "app"
-version = "0.0.2"
-template = true
-format = "normal"
+version = "1.6.1"
 [application]
 id = "pi"
-
-
-[template.versions]
-kind = "list"
-
-[[template.versions.item]]
-version = "1.6.0"
-
-[[template.versions.item]]
-version = "1.6.1"
-
-[template.digests]
-kind = "sha256sums"
-url = "https://github.com/earendil-works/pi/releases/download/v{version}/SHA256SUMS"
 
 [[installer_options]]
 id = "linux-x64-standalone"
@@ -30,8 +14,8 @@ platform_name = "Linux"
 arch = "x86_64"
 [installer_options.installation]
 type = "tar_gz"
-source = "https://github.com/earendil-works/pi/releases/download/v{version}/pi-linux-x64.tar.gz"
-sha256 = "{sha256:pi-linux-x64.tar.gz}"
+source = "https://github.com/earendil-works/pi/releases/download/v1.6.1/pi-linux-x64.tar.gz"
+sha256 = "3c7f00715eb512e165c0da8cad314d73c83b54d5bf7748be4adc618fc8357b68"
 payload_root = "pi"
 [[installer_options.launchers]]
 id = "main"
@@ -51,8 +35,8 @@ platform_name = "macOS"
 arch = "x86_64"
 [installer_options.installation]
 type = "tar_gz"
-source = "https://github.com/earendil-works/pi/releases/download/v{version}/pi-darwin-x64.tar.gz"
-sha256 = "{sha256:pi-darwin-x64.tar.gz}"
+source = "https://github.com/earendil-works/pi/releases/download/v1.6.1/pi-darwin-x64.tar.gz"
+sha256 = "5c2df5744c7828cc8b78c5665a3a785cc073130005c711d35017c6a5c419169a"
 payload_root = "pi"
 [[installer_options.launchers]]
 id = "main"
@@ -72,8 +56,8 @@ platform_name = "Windows"
 arch = "x86_64"
 [installer_options.installation]
 type = "zip"
-source = "https://github.com/earendil-works/pi/releases/download/v{version}/pi-windows-x64.zip"
-sha256 = "{sha256:pi-windows-x64.zip}"
+source = "https://github.com/earendil-works/pi/releases/download/v1.6.1/pi-windows-x64.zip"
+sha256 = "dbb007c8c50782de1642382fed777c60252aab080f36eef7823324c574c1f3e4"
 [[installer_options.launchers]]
 id = "main"
 name = "pi"
@@ -92,8 +76,8 @@ platform_name = "macOS"
 arch = "aarch64"
 [installer_options.installation]
 type = "tar_gz"
-source = "https://github.com/earendil-works/pi/releases/download/v{version}/pi-darwin-arm64.tar.gz"
-sha256 = "{sha256:pi-darwin-arm64.tar.gz}"
+source = "https://github.com/earendil-works/pi/releases/download/v1.6.1/pi-darwin-arm64.tar.gz"
+sha256 = "d8fd8e24c2a5054ae383d83b26f6eb6f950edf613917e434a52394f44cd4d933"
 payload_root = "pi"
 [[installer_options.launchers]]
 id = "main"
